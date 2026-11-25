@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Difan Tan — Computer System &amp; Architecture | HUST</title>
+  <meta name="description" content="Difan Tan (谭頔凡), Ph.D. Candidate in Computer System and Architecture at HUST (IDSM Lab). Research on cloud block storage scheduling (ASPLOS '25 TELA, arXiv '26 TIDAL) and Systems for AI.">
+  <meta property="og:title" content="Difan Tan — Computer System & Architecture">
+  <meta property="og:description" content="Ph.D. Candidate at HUST IDSM Lab. Cloud block storage scheduling, temporal load modeling, and systems for AI.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bryce-tan.github.io/">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content" data-i18n="skip">Skip to main content</a>
+
+  <div class="page-frame">
+    <!-- Minimal Sticky Top Utility & Section Navigation -->
+    <nav class="topbar" aria-label="Primary navigation">
+      <div class="topbar-inner">
+        <a href="#top" class="brand-mark">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span data-i18n="brandName">Difan Tan</span>
+        </a>
+
+        <div class="subnav-track">
+          <div class="subnav-indicator" aria-hidden="true"></div>
+          <ul>
+            <li><a href="#about" class="nav-anchor is-active"><span class="nav-idx">01</span><span data-i18n="navAbout">About</span></a></li>
+            <li><a href="#publications" class="nav-anchor"><span class="nav-idx">02</span><span data-i18n="navPubs">Publications</span></a></li>
+            <li><a href="#activities" class="nav-anchor"><span class="nav-idx">03</span><span data-i18n="navActivities">Artifacts &amp; Honors</span></a></li>
+            <li><a href="#beyond" class="nav-anchor"><span class="nav-idx">04</span><span data-i18n="navBeyond">Beyond</span></a></li>
+          </ul>
+        </div>
+
+        <div class="topbar-right">
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false" lang="zh-Hans">中文</button>
+          </div>
+          <a href="assets/pdf/cv.pdf" class="topbar-cv" data-cv-link target="_blank" rel="noopener">
+            <span data-i18n="topbarCv">CV</span>
+            <svg class="icon-arrow" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" focusable="false">
+              <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Centered Architectural Sheet (1060px) -->
+    <main id="main-content" class="sheet">
+      <!-- HERO BENTO ROW: Bounded Deep Prussian Identity Card + About & Recent Stack -->
+      <section id="about" class="section-row hero-bento" aria-labelledby="heading-name">
+        <header id="top" class="profile-card">
+          <svg class="card-lines" viewBox="0 0 260 200" aria-hidden="true" focusable="false">
+            <g fill="none" stroke="currentColor" stroke-width="0.75">
+              <line x1="70" y1="0" x2="70" y2="200" opacity="0.18"/>
+              <line x1="160" y1="0" x2="160" y2="200" opacity="0.14"/>
+              <line x1="0" y1="70" x2="260" y2="70" opacity="0.14"/>
+              <line x1="0" y1="145" x2="260" y2="145" opacity="0.14"/>
+              <circle cx="160" cy="70" r="3" fill="currentColor" opacity="0.45"/>
+              <path d="M20 145 C 65 145, 80 70, 130 70 C 180 70, 195 145, 250 145" stroke-width="1.05" opacity="0.32"/>
+              <path d="M20 96 C 65 96, 85 145, 130 145 C 175 145, 195 70, 250 70" stroke-dasharray="3 4" opacity="0.24"/>
+            </g>
+          </svg>
+
+          <div class="profile-top">
+            <figure class="avatar-frame">
+              <img
+                src="assets/img/profile.jpg"
+                alt="Difan Tan desk illustration avatar"
+                width="180"
+                height="180"
+                decoding="async"
+              >
+            </figure>
+
+            <div class="profile-title-group">
+              <h1 id="heading-name" class="site-name" data-i18n="profileName">Difan Tan</h1>
+              <p class="name-cn" data-i18n="profileSubName">谭頔凡</p>
+              <p class="role-line" data-i18n="profileRole">Ph.D. Candidate</p>
+              <p class="field-line" data-i18n="profileField">Computer System &amp; Architecture</p>
+            </div>
+          </div>
+
+          <div class="profile-meta">
+            <p class="org-line" data-i18n="profileLab">Intelligent Data Storage &amp; Management (IDSM) Lab</p>
+            <p class="org-sub" data-i18n="profileUni">Huazhong University of Science and Technology · Wuhan · Exp. June 2027</p>
+          </div>
+
+          <div class="profile-actions" aria-label="Direct actions">
+            <a href="assets/pdf/cv.pdf" class="cv-button" data-cv-link target="_blank" rel="noopener">
+              <span data-i18n="downloadCv">Download CV</span>
+              <svg class="icon-arrow" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true" focusable="false">
+                <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square"/>
+              </svg>
+            </a>
+
+            <div class="profile-links">
+              <a href="mailto:difan_tan@hust.edu.cn" class="rail-link">difan_tan@hust.edu.cn</a>
+              <button
+                type="button"
+                class="icon-copy-btn"
+                data-copy="difan_tan@hust.edu.cn"
+                data-toast-key="toastEmail"
+                aria-label="Copy email address"
+                title="Copy email"
+              >
+                <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" focusable="false">
+                  <rect x="5" y="5" width="8.5" height="8.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+                  <path d="M3 10.5V2.5h8" fill="none" stroke="currentColor" stroke-width="1.4"/>
+                </svg>
+              </button>
+              <span class="rail-sep" aria-hidden="true">/</span>
+              <a href="https://github.com/bryce-tan" class="rail-link" target="_blank" rel="noopener">
+                <span>GitHub</span>
+                <svg class="icon-arrow" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" focusable="false">
+                  <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="square"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <p class="status-line">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="statusText">Open to research collaboration &amp; 2027 R&amp;D roles</span>
+          </p>
+        </header>
+
+        <!-- Right Complementary Editorial Stack: About + Compact Recent -->
+        <div class="hero-right">
+          <div class="plane about-plane">
+            <h2 class="section-heading" data-i18n="secAbout">01 / ABOUT</h2>
+            <p class="bio-lead" data-i18n="bioLead">
+              I am a Ph.D. candidate in Computer System and Architecture in the IDSM Lab at Huazhong University of Science and Technology (HUST), advised by Prof. Hua Wang and Prof. Ke Zhou.
+            </p>
+            <p class="bio-text" data-i18n-html="bioText">
+              My research bridges <strong>ML for Systems</strong> and <strong>Systems for AI</strong>. On the ML for Systems side, I study cloud resource management—modeling temporal load dynamics and extracting workload semantics to design practical, scalable scheduling policies for production cloud block storage. On the Systems for AI side, I explore data-pipeline and serving optimizations for end-to-end efficiency.
+            </p>
+            <ul class="focus-tags" aria-label="Research areas">
+              <li data-i18n="tag1">Cloud Block Storage</li>
+              <li data-i18n="tag2">Temporal Scheduling</li>
+              <li data-i18n="tag3">ML for Systems</li>
+              <li data-i18n="tag4">Systems for AI</li>
+            </ul>
+          </div>
+
+          <aside class="plane updates-strip" aria-label="Recent highlights">
+            <p class="panel-label" data-i18n="recentLabel">Recent</p>
+            <ol class="updates-row">
+              <li>
+                <time datetime="2026-05">2026.05</time>
+                <span data-i18n-html="recent1">Preprint <strong>TIDAL</strong> on <a href="https://arxiv.org/abs/2605.18066" target="_blank" rel="noopener" class="sweep-link">arXiv</a></span>
+              </li>
+              <li>
+                <time datetime="2025-08">2025.08</time>
+                <span data-i18n-html="recent2">Invited talk · <strong>CCF ChinaStorage '25</strong></span>
+              </li>
+              <li>
+                <time datetime="2025-04">2025.04</time>
+                <span data-i18n-html="recent3">Presented <strong>TELA</strong> · <strong>ASPLOS '25</strong></span>
+              </li>
+            </ol>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 02 / SELECTED PUBLICATIONS & PATENT -->
+      <section id="publications" class="section-row" aria-labelledby="heading-publications">
+        <div class="section-bar">
+          <h2 id="heading-publications" class="section-heading" data-i18n="secPubs">02 / SELECTED PUBLICATIONS &amp; PATENT</h2>
+          <span class="section-rule" aria-hidden="true"></span>
+        </div>
+
+        <ol class="pub-list">
+          <li class="plane pub-entry">
+            <div class="pub-row">
+              <div class="pub-aside">
+                <span class="venue-seal seal-asplos">ASPLOS '25</span>
+                <span class="pub-year">2025</span>
+              </div>
+              <div class="pub-main">
+                <h3 class="pub-title">Tela: A Temporal Load-Aware Cloud Virtual Disk Placement Scheme</h3>
+                <p class="pub-authors">
+                  <strong>Difan Tan</strong>, Jiawei Li, Hua Wang, Xiaoxiao Li, Wenbo Liu, Zijin Qin, Ke Zhou, Ming Xie, Mengling Tao
+                </p>
+                <p class="pub-venue">
+                  Proceedings of the 30th ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS '25).
+                </p>
+                <p class="pub-summary" data-i18n="telaSummary">
+                  Formulates cloud virtual disk placement as a temporal load balancing problem; forecasts disk peak-and-valley load profiles at placement time to co-locate complementary workloads and alleviate storage hotspots on production Tencent Cloud CBS traces.
+                </p>
+                <div class="pub-actions">
+                  <a href="https://doi.org/10.1145/3669940.3707252" target="_blank" rel="noopener" class="sweep-link">
+                    <span data-i18n="linkAcm">ACM DOI</span>
+                    <svg class="icon-arrow" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" focusable="false">
+                      <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+                    </svg>
+                  </a>
+                  <span class="action-sep" aria-hidden="true">/</span>
+                  <a href="https://github.com/Tencent/Cloud-Volume-Workload-Traces" target="_blank" rel="noopener" class="sweep-link">
+                    <span data-i18n="linkTraces">Tencent CBS Traces</span>
+                    <svg class="icon-arrow" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" focusable="false">
+                      <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+                    </svg>
+                  </a>
+                  <span class="action-sep" aria-hidden="true">/</span>
+                  <button type="button" class="inline-btn bib-toggle" aria-expanded="false" aria-controls="bib-tela">BibTeX</button>
+                </div>
+                <div id="bib-tela" class="bib-drawer" aria-hidden="true" inert>
+                  <div class="bib-clip">
+                    <div class="bib-inner">
+                      <div class="bib-toolbar">
+                        <span class="bib-label">BibTeX</span>
+                        <button type="button" class="copy-micro-btn" data-copy-target="bib-code-tela" data-toast-key="toastBib" data-i18n="copyCitation">Copy citation</button>
+                      </div>
+                      <pre><code id="bib-code-tela">@inproceedings{tan2025tela,
+  author    = {Tan, Difan and Li, Jiawei and Wang, Hua and Li, Xiaoxiao and Liu, Wenbo and Qin, Zijin and Zhou, Ke and Xie, Ming and Tao, Mengling},
+  title     = {Tela: A Temporal Load-Aware Cloud Virtual Disk Placement Scheme},
+  booktitle = {Proceedings of the 30th ACM International Conference on Architectural Support for Programming Languages and Operating Systems (ASPLOS '25)},
+  year      = {2025},
+  doi       = {10.1145/3669940.3707252}
+}</code></pre>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="plane pub-entry">
+            <div class="pub-row">
+              <div class="pub-aside">
+                <span class="venue-seal seal-arxiv">arXiv '26</span>
+                <span class="pub-year">2026</span>
+              </div>
+              <div class="pub-main">
+                <h3 class="pub-title">TIDAL: Recovering Temporal Phase for Cloud Block Storage Placement from LLM-Derived Semantics</h3>
+                <p class="pub-authors">
+                  <strong>Difan Tan</strong>, Changlin Wan, Jiawen Liu, Hua Wang, Ke Zhou
+                </p>
+                <p class="pub-venue">
+                  arXiv preprint arXiv:2605.18066, May 2026.
+                </p>
+                <p class="pub-summary" data-i18n="tidalSummary">
+                  Addresses cold-start virtual disk placement by extracting application semantics from unstructured provisioning metadata via offline-to-online LLM distillation, turning semantic context into phase-aware placement signals for lightweight CPU-only control planes.
+                </p>
+                <div class="pub-actions">
+                  <a href="https://arxiv.org/abs/2605.18066" target="_blank" rel="noopener" class="sweep-link">
+                    <span>arXiv</span>
+                    <svg class="icon-arrow" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" focusable="false">
+                      <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+                    </svg>
+                  </a>
+                  <span class="action-sep" aria-hidden="true">/</span>
+                  <a href="https://arxiv.org/pdf/2605.18066" target="_blank" rel="noopener" class="sweep-link">
+                    <span>PDF</span>
+                    <svg class="icon-arrow" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" focusable="false">
+                      <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+                    </svg>
+                  </a>
+                  <span class="action-sep" aria-hidden="true">/</span>
+                  <button type="button" class="inline-btn bib-toggle" aria-expanded="false" aria-controls="bib-tidal">BibTeX</button>
+                </div>
+                <div id="bib-tidal" class="bib-drawer" aria-hidden="true" inert>
+                  <div class="bib-clip">
+                    <div class="bib-inner">
+                      <div class="bib-toolbar">
+                        <span class="bib-label">BibTeX</span>
+                        <button type="button" class="copy-micro-btn" data-copy-target="bib-code-tidal" data-toast-key="toastBib" data-i18n="copyCitation">Copy citation</button>
+                      </div>
+                      <pre><code id="bib-code-tidal">@article{tan2026tidal,
+  author  = {Tan, Difan and Wan, Changlin and Liu, Jiawen and Wang, Hua and Zhou, Ke},
+  title   = {TIDAL: Recovering Temporal Phase for Cloud Block Storage Placement from LLM-Derived Semantics},
+  journal = {arXiv preprint arXiv:2605.18066},
+  year    = {2026}
+}</code></pre>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="plane pub-entry pub-compact">
+            <div class="pub-row">
+              <div class="pub-aside">
+                <span class="venue-seal seal-patent" data-i18n="patentSeal">CN Patent</span>
+              </div>
+              <div class="pub-main">
+                <h3 class="pub-title" data-i18n="patentTitle">Method and System for Constructing Missing Rate Curves in Heterogeneous Granularity Storage Systems</h3>
+                <p class="pub-authors" data-i18n-html="patentMeta">
+                  Xiaojun Guo, Hua Wang, Ke Zhou, Yaodong Han, <strong>Difan Tan</strong> · <span class="venue-inline">ZL202210789994.4 (Granted) · Implemented in <em>FLOWS</em> (EuroSys '24)</span>
+                </p>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 03 / ARTIFACTS, TALKS & HONORS -->
+      <section id="activities" class="section-row" aria-labelledby="heading-activities">
+        <div class="section-bar">
+          <h2 id="heading-activities" class="section-heading" data-i18n="secActivities">03 / ARTIFACTS, TALKS &amp; HONORS</h2>
+          <span class="section-rule" aria-hidden="true"></span>
+        </div>
+
+        <div class="dual-grid">
+          <div class="plane panel-card">
+            <p class="panel-label" data-i18n="labelArtifacts">Artifacts &amp; Talks</p>
+            <div class="compact-list">
+              <div class="compact-item">
+                <span class="micro-pill pill-green" data-i18n="pillDataset">Dataset</span>
+                <div>
+                  <a href="https://github.com/Tencent/Cloud-Volume-Workload-Traces" target="_blank" rel="noopener" class="sweep-link item-link">
+                    <span data-i18n="traceTitle">Tencent Cloud Block Storage IO Traces</span>
+                    <svg class="icon-arrow" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" focusable="false">
+                      <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+                    </svg>
+                  </a>
+                  <p class="item-meta" data-i18n="traceMeta">Production provisioning metadata &amp; I/O traces released with TELA.</p>
+                </div>
+              </div>
+
+              <div class="compact-item">
+                <span class="micro-pill pill-amber" data-i18n="pillDemo">Demo</span>
+                <div>
+                  <a href="https://www.bilibili.com/video/BV1eb4y1n7hG/" target="_blank" rel="noopener" class="sweep-link item-link">
+                    <span data-i18n="demoTitle">Tencent "Kaiwu" Multi-Agent RL Strategy</span>
+                    <svg class="icon-arrow" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true" focusable="false">
+                      <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+                    </svg>
+                  </a>
+                  <p class="item-meta" data-i18n="demoMeta">Multi-agent RL policy &amp; reward shaping demo for MOBA gameplay.</p>
+                </div>
+              </div>
+
+              <div class="compact-item item-rule">
+                <time class="compact-date" datetime="2025-08">2025.08</time>
+                <div>
+                  <p class="item-title" data-i18n="talk1Title">CCF ChinaStorage 2025 · Invited Talk</p>
+                  <p class="item-meta" data-i18n="talk1Meta">Load Balancing in Cloud Block Storage Systems (TELA) · Wuhan</p>
+                </div>
+              </div>
+
+              <div class="compact-item">
+                <time class="compact-date" datetime="2025-04">2025.04</time>
+                <div>
+                  <p class="item-title" data-i18n="talk2Title">ASPLOS '25 · Conference Presentation</p>
+                  <p class="item-meta" data-i18n="talk2Meta">TELA: Temporal Load-Aware Virtual Disk Placement · Rotterdam</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="plane panel-card">
+            <p class="panel-label" data-i18n="labelHonors">Selected Honors</p>
+            <ol class="honors-timeline">
+              <li>
+                <span class="tl-dot" aria-hidden="true"></span>
+                <span class="compact-date">2022–25</span>
+                <div>
+                  <p class="item-title" data-i18n="honor1Title">Ph.D. Academic Scholarship</p>
+                  <p class="item-meta" data-i18n="honor1Meta">Huazhong University of Science and Technology</p>
+                </div>
+              </li>
+              <li>
+                <span class="tl-dot" aria-hidden="true"></span>
+                <span class="compact-date">2022.12</span>
+                <div>
+                  <p class="item-title" data-i18n="honor2Title">4th Place, 3rd Tencent "Kaiwu" RL Competition</p>
+                  <p class="item-meta" data-i18n="honor2Meta">Multi-Agent Reinforcement Learning Track</p>
+                </div>
+              </li>
+              <li>
+                <span class="tl-dot" aria-hidden="true"></span>
+                <span class="compact-date">2022.10</span>
+                <div>
+                  <p class="item-title" data-i18n="honor3Title">Gold Medal, "Internet+" Innovation Competition</p>
+                  <p class="item-meta" data-i18n="honor3Meta">China International College Students' Innovation Competition</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 / BEYOND RESEARCH -->
+      <section id="beyond" class="section-row beyond-band" aria-labelledby="heading-beyond">
+        <div class="beyond-inner">
+          <div class="beyond-left">
+            <h2 id="heading-beyond" class="section-heading" data-i18n="secBeyond">04 / BEYOND RESEARCH</h2>
+            <p class="beyond-lead" data-i18n="beyondLead">Away from systems and traces, keeping life balanced with sport, visual culture, and small side builds.</p>
+          </div>
+
+          <ul class="beyond-facets" aria-label="Personal interests">
+            <li>
+              <span class="facet-k" data-i18n="facet1K">Athletics</span>
+              <span class="facet-v" data-i18n="facet1V">Football &amp; badminton</span>
+            </li>
+            <li>
+              <span class="facet-k" data-i18n="facet2K">Visuals &amp; Sound</span>
+              <span class="facet-v" data-i18n="facet2V">Film, photography &amp; music</span>
+            </li>
+            <li>
+              <span class="facet-k" data-i18n="facet3K">Side Projects</span>
+              <span class="facet-v" data-i18n="facet3V">Building small software tools</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span data-i18n="footerCopy">&copy; 2026 Difan Tan · IDSM Lab, Huazhong University of Science and Technology</span>
+        <a href="mailto:difan_tan@hust.edu.cn" class="sweep-link">difan_tan@hust.edu.cn</a>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Minimal Feedback Toast -->
+  <div class="copy-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

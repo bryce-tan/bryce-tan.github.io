@@ -1,0 +1,7 @@
+.DS_Store
+**/.DS_Store
+
+# Keep local design/product strategy docs private (never publish to public GitHub Pages repo)
+PRODUCT.md
+DESIGN.md
+.impeccable/

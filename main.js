@@ -20,10 +20,11 @@
         'I am a Ph.D. candidate in the IDSM Lab at Huazhong University of Science and Technology, advised by Prof. Hua Wang and Prof. Ke Zhou. My research bridges <strong>ML for Systems</strong> (temporal load modeling and cloud block storage scheduling) and <strong>Systems for AI</strong> (serving and data-pipeline optimization for AI workloads).',
       downloadCv: 'Download CV',
       recentLabel: 'RECENT',
-      recentSpandc: "<strong>SpanDC</strong> · VLDB '27 (PVLDB)",
       recentTidal:
         '<strong>TIDAL</strong> · <a href="https://arxiv.org/abs/2605.18066" target="_blank" rel="noopener" class="inline-text-link">arXiv</a>',
       recentChinastorage: "Invited Talk · <strong>ChinaStorage '25</strong>",
+      recentTelaAsplos:
+        '<strong>TELA</strong> · <a href="https://doi.org/10.1145/3669940.3707252" target="_blank" rel="noopener" class="inline-text-link">ASPLOS \'25</a>',
       statusText: 'Expected June 2027 · Open to R&D & collaboration',
       secPubs: '02 / SELECTED PUBLICATIONS & PATENT',
       linkAcm: 'ACM DOI',
@@ -99,10 +100,11 @@
         '华中科技大学智能数据存储与管理实验室（IDSM Lab）在读博士，师从王桦教授与周可教授。研究涵盖 <strong>ML for Systems</strong>（云块存储时序负载建模与智能调度）与 <strong>Systems for AI</strong>（面向大模型服务与训练数据流水线的系统优化）。',
       downloadCv: '下载中文简历',
       recentLabel: '近期动态',
-      recentSpandc: "<strong>SpanDC</strong> 被 <strong>VLDB '27</strong> 录用",
       recentTidal:
         '<strong>TIDAL</strong> 预印本上线 <a href="https://arxiv.org/abs/2605.18066" target="_blank" rel="noopener" class="inline-text-link">arXiv</a>',
       recentChinastorage: "特邀报告 · <strong>ChinaStorage '25</strong>",
+      recentTelaAsplos:
+        '<strong>TELA</strong> 宣讲于 <a href="https://doi.org/10.1145/3669940.3707252" target="_blank" rel="noopener" class="inline-text-link">ASPLOS \'25</a>',
       statusText: '预计 2027.06 毕业 · 欢迎学术合作与研发交流',
       secPubs: '02 / 代表性论文与专利',
       linkAcm: 'ACM 论文',

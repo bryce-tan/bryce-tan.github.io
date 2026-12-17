@@ -29,11 +29,12 @@
       tag3: 'ML for Systems',
       tag4: 'Systems for AI',
       recentLabel: 'Recent',
-      recent1:
+      recent1: "<strong>SpanDC</strong> accepted to <strong>VLDB '27</strong> (PVLDB)",
+      recent2:
         'Preprint <strong>TIDAL</strong> on <a href="https://arxiv.org/abs/2605.18066" target="_blank" rel="noopener" class="sweep-link">arXiv</a>',
-      recent2: "Invited talk · <strong>CCF ChinaStorage '25</strong>",
-      recent3: "Presented <strong>TELA</strong> · <strong>ASPLOS '25</strong>",
+      recent3: "Invited talk · <strong>CCF ChinaStorage '25</strong>",
       secPubs: '02 / SELECTED PUBLICATIONS & PATENT',
+      spandcVenue: 'Proceedings of the VLDB Endowment (PVLDB), Vol. 20 / VLDB 2027 (Accepted).',
       telaSummary:
         'Formulates cloud virtual disk placement as a temporal load balancing problem; forecasts disk peak-and-valley load profiles at placement time to co-locate complementary workloads and alleviate storage hotspots on production Tencent Cloud CBS traces.',
       tidalSummary:
@@ -108,11 +109,12 @@
       tag3: 'ML for Systems',
       tag4: 'Systems for AI',
       recentLabel: '近期动态',
-      recent1:
+      recent1: "合作论文 <strong>SpanDC</strong> 被 <strong>VLDB '27</strong>（PVLDB）录用",
+      recent2:
         '预印本 <strong>TIDAL</strong> 发布于 <a href="https://arxiv.org/abs/2605.18066" target="_blank" rel="noopener" class="sweep-link">arXiv</a>',
-      recent2: '受邀于 <strong>CCF ChinaStorage \'25</strong> 作报告',
-      recent3: '于鹿特丹 <strong>ASPLOS \'25</strong> 报告 <strong>TELA</strong>',
+      recent3: '受邀于 <strong>CCF ChinaStorage \'25</strong> 作报告',
       secPubs: '02 / 代表性论文与专利',
+      spandcVenue: 'Proceedings of the VLDB Endowment (PVLDB), Vol. 20 / VLDB 2027（已录用，CCF-A）。',
       telaSummary:
         '将云块存储中的虚拟磁盘放置建模为时序负载均衡问题；在放置阶段预测云盘负载峰谷特征并进行互补放置，基于腾讯云 CBS 生产级 Trace 验证其对底层存储热点的缓解效果。',
       tidalSummary:

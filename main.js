@@ -3,7 +3,7 @@
   const I18N = {
     en: {
       pageTitle: 'Difan Tan — Computer System & Architecture | HUST',
-      cvHref: 'assets/pdf/cv.pdf',
+      cvHref: 'assets/pdf/cv.pdf?v=20261217',
       skip: 'Skip to main content',
       brandName: 'Difan Tan',
       navAbout: 'About',
@@ -29,10 +29,10 @@
       tag3: 'ML for Systems',
       tag4: 'Systems for AI',
       recentLabel: 'Recent',
-      recent1: "<strong>SpanDC</strong> accepted to <strong>VLDB '27</strong> (PVLDB)",
-      recent2:
+      recentSpandc: "<strong>SpanDC</strong> accepted to <strong>VLDB '27</strong> (PVLDB)",
+      recentTidal:
         'Preprint <strong>TIDAL</strong> on <a href="https://arxiv.org/abs/2605.18066" target="_blank" rel="noopener" class="sweep-link">arXiv</a>',
-      recent3: "Invited talk · <strong>CCF ChinaStorage '25</strong>",
+      recentChinastorage: "Invited talk · <strong>CCF ChinaStorage '25</strong>",
       secPubs: '02 / SELECTED PUBLICATIONS & PATENT',
       spandcVenue: 'Proceedings of the VLDB Endowment (PVLDB), Vol. 20 / VLDB 2027 (Accepted).',
       telaSummary:
@@ -83,7 +83,7 @@
     },
     zh: {
       pageTitle: '谭頔凡 (Difan Tan) — 计算机系统结构 | 华中科技大学',
-      cvHref: 'assets/pdf/cv-zh.pdf',
+      cvHref: 'assets/pdf/cv-zh.pdf?v=20261217',
       skip: '跳至正文内容',
       brandName: '谭頔凡',
       navAbout: '简介',
@@ -109,10 +109,10 @@
       tag3: 'ML for Systems',
       tag4: 'Systems for AI',
       recentLabel: '近期动态',
-      recent1: "合作论文 <strong>SpanDC</strong> 被 <strong>VLDB '27</strong>（PVLDB）录用",
-      recent2:
+      recentSpandc: "合作论文 <strong>SpanDC</strong> 被 <strong>VLDB '27</strong>（PVLDB）录用",
+      recentTidal:
         '预印本 <strong>TIDAL</strong> 发布于 <a href="https://arxiv.org/abs/2605.18066" target="_blank" rel="noopener" class="sweep-link">arXiv</a>',
-      recent3: '受邀于 <strong>CCF ChinaStorage \'25</strong> 作报告',
+      recentChinastorage: '受邀于 <strong>CCF ChinaStorage \'25</strong> 作报告',
       secPubs: '02 / 代表性论文与专利',
       spandcVenue: 'Proceedings of the VLDB Endowment (PVLDB), Vol. 20 / VLDB 2027（已录用，CCF-A）。',
       telaSummary:
